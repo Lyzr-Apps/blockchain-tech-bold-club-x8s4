@@ -1,0 +1,12 @@
+{
+  "agent_name": "Blockchain Explainer Agent",
+  "agent_id": "69a06637d52d9d2eb3b1f621",
+  "agent_type": "text",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "response": "string - The blockchain explanation or answer in markdown format",
+    "topic": "string - The main blockchain topic being discussed",
+    "related_topics": "array of strings - List of related blockchain topics"
+  }
+}

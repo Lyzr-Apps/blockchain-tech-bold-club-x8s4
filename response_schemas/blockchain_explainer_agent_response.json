@@ -1,0 +1,22 @@
+{
+  "agent_name": "Blockchain Explainer Agent",
+  "agent_id": "69a06637d52d9d2eb3b1f621",
+  "description": "Answers user questions about blockchain technology, explains concepts in simple language, provides real-time information on blockchain trends, DeFi, NFTs, smart contracts, consensus mechanisms, and more. Uses web search to provide current and accurate answers. Memory enabled for multi-turn conversations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "topic": "string",
+    "related_topics": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "response": "The blockchain explanation or answer in markdown format",
+    "topic": "The main blockchain topic being discussed",
+    "related_topics": [
+      "sample string"
+    ]
+  }
+}
